@@ -1,0 +1,27 @@
+{
+  "name": "circuit-constraint-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Circom and Noir ZK circuit constraint analysis",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "inspect": "npx @modelcontextprotocol/inspector tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@distributedlab/circom-parser": "^0.2.6",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@noir-lang/noir_wasm": "^1.0.0-beta.19"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitest/coverage-v8": "^4.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
